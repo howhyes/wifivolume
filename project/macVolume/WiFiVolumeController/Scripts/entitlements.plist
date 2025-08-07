@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- 允许应用在沙盒外运行，以便访问系统音量和WiFi -->
+    <key>com.apple.security.app-sandbox</key>
+    <false/>
+    
+    <!-- 网络访问权限 -->
+    <key>com.apple.security.network.client</key>
+    <true/>
+    
+    <!-- 允许访问用户选择的文件 -->
+    <key>com.apple.security.files.user-selected.read-write</key>
+    <true/>
+    
+    <!-- 允许访问下载文件夹 -->
+    <key>com.apple.security.files.downloads.read-write</key>
+    <true/>
+    
+    <!-- 硬化运行时权限 -->
+    <key>com.apple.security.cs.allow-jit</key>
+    <false/>
+    
+    <key>com.apple.security.cs.allow-unsigned-executable-memory</key>
+    <false/>
+    
+    <key>com.apple.security.cs.allow-dyld-environment-variables</key>
+    <false/>
+    
+    <key>com.apple.security.cs.disable-library-validation</key>
+    <false/>
+    
+    <!-- 允许访问音频设备 -->
+    <key>com.apple.security.device.audio-input</key>
+    <true/>
+    
+    <!-- 允许访问位置服务（WiFi需要） -->
+    <key>com.apple.security.personal-information.location</key>
+    <true/>
+    
+    <!-- 允许发送通知 -->
+    <key>com.apple.security.application-groups</key>
+    <array>
+        <string>group.com.example.wifivolume</string>
+    </array>
+</dict>
+</plist>
